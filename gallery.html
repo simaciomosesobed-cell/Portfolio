@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Gallery</title>
+
+  <link rel="icon" href="images/webp.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="finalreqstyle.css">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+
+<div id="loader">
+  <img src="images/loading.jpg" class="loader-img">
+</div>
+
+
+<div class="menu-container">
+  <div id="menu-toggle">☰ Menu</div>
+  <ul id="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Me</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contactUs.html">Contact</a></li>
+    <li><a href="login.html">Log In</a></li>
+  </ul>
+</div>
+
+
+<h1>My Photo Gallery</h1>
+
+<div class="gallery-grid">
+    
+  <img src="images/meformal.jpg" onclick="openImg(this.src)">
+  <img src="images/tesda.jpg" onclick="openImg(this.src)">
+  <img src="images/cityhall.jpg" onclick="openImg(this.src)">
+  <img src="images/ojt.jpg" onclick="openImg(this.src)">
+  <img src="images/html.png" onclick="openImg(this.src)">
+  <img src="images/css.png" onclick="openImg(this.src)">
+  <img src="images/java.png" onclick="openImg(this.src)">
+  <img src="images/js.png" onclick="openImg(this.src)">
+</div>
+
+
+<div id="popup">
+  <span onclick="closeImg()">✖</span>
+  <img id="bigImg">
+</div>
+
+<hr>
+<footer>Copyright © 2026, Moses Obed B. Simacio, All rights reserved.</footer>
+<hr>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+<script>
+function openImg(src) {
+  document.getElementById("popup").style.display = "flex";
+  document.getElementById("bigImg").src = src;
+}
+
+function closeImg() {
+  document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
